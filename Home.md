@@ -1,1 +1,1 @@
-Welcome to the kurukshetra wiki!
+Full Documentation: https://docs.kurukshetra.io/
